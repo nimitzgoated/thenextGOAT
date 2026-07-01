@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SevaSetu",
+  "description": "High-Security smart resident portal featuring Voice-to-Ticket automation, AI-filtered community chat, real-time ledger transparencies, and interactive bylaws bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
